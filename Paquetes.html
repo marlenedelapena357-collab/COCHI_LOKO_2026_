@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Documento sin título</title>
+	<style type="text/css">
+
+#Base{
+    position: relative;
+    width: 2000px;
+    height: 1500px;
+    background-color:#F8DDE1;
+    margin: auto;
+}
+
+body {
+    background-color: #000000;
+}
+
+#Encabezado{
+    position: absolute;
+    width: 2000px;
+    height: 150px;
+    left: 0px;
+    top: 0px;
+    background: linear-gradient(90deg,#FF5C8A,#F6E4E7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Comic Sans MS;
+    font-weight: bold;
+}
+
+
+nav {
+    display: flex;
+    gap: 40px;
+    font-size: 22px;
+}
+
+
+nav a{
+    text-decoration: none;
+    color: black;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+
+
+
+
+
+details {
+    cursor: pointer;
+}
+
+details summary{
+    list-style: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+
+
+
+#Imagen1{
+    position: absolute;
+    width: 700px;
+    left: 50px;
+    top: 200px;
+}
+
+
+
+</style>
+</head>
+
+<body>
+<div id="Base">
+
+    <div id="Encabezado"><img src="Imagenes/LOGO DE MI EMPRESA.jpg" width="150" height="150" alt=""/>
+        <nav> <a href="Index.html">Inicio</a>
+
+            <details>
+                <summary>Paquetes</summary>
+                <div style="display:flex; flex-direction:column; background:white;">
+                    <a href="Paquete 1.html">Barra de Snacks</a>
+                    <a href="Paquete 2.html">Barra de Paletas</a>
+                    <a href="Paquete 3.html">Esquites y Dorinachos</a>
+                    <a href="Paquete 4.html">Barra Mixta</a>
+                </div>
+            </details>
+
+            <a href="Team.html">Team</a>
+            <a href="Contacto.html">Contacto</a>
+
+        </nav>
+    </div>
+
+</div>
+
+</body>
+</html>
+
